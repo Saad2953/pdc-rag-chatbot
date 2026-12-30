@@ -1,0 +1,11 @@
+torch
+transformers
+accelerate
+sentence-transformers
+faiss-cpu
+pymupdf
+gradio
+datasets
+peft
+trl
+huggingface_hub

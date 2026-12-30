@@ -221,3 +221,21 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# PDC chatbot project files
+
+# Raw PDF documents
+data/raw/
+
+# Processed PDF text
+data/processed/
+
+# Vector database
+vectorstore/
+
+# Downloaded and fine-tuned models
+models/
+*.gguf
+
+# Secrets and credentials
+.env
